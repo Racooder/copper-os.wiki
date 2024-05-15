@@ -15,11 +15,11 @@ CopperUtility is a collection of utility functions for various Copper OS librari
 
 ##### new(): [List](https://github.com/Racooder/copper-os/wiki/CopperUtility#List)
 
-##### pushLeft(value: [any](https://www.lua.org/pil/2.html))
+##### pushLeft(`value`: [any](https://www.lua.org/pil/2.html))
 
 Adds a value to the beginning of the list
 
-##### pushRight(value: [any](https://www.lua.org/pil/2.html))
+##### pushRight(`value`: [any](https://www.lua.org/pil/2.html))
 
 Adds a value to the end of the list
 
@@ -33,10 +33,10 @@ Removes and returns the last value of the list
 
 ## Functions
 
-### splitString(inputstr: [string](https://www.lua.org/pil/2.4.html), sep: [string](https://www.lua.org/pil/2.4.html)) : [string](https://www.lua.org/pil/2.4.html)
+##### splitString(`inputstr`: [string](https://www.lua.org/pil/2.4.html), `sep`: [string](https://www.lua.org/pil/2.4.html)) : [string](https://www.lua.org/pil/2.4.html)
 
 Splits a string into a table of strings based on a separator.
 
-### concatTables(t1: [table](https://www.lua.org/pil/2.5.html), t2: [table](https://www.lua.org/pil/2.5.html)) : [table](https://www.lua.org/pil/2.5.html)
+##### concatTables(`t1`: [table](https://www.lua.org/pil/2.5.html), `t2`: [table](https://www.lua.org/pil/2.5.html)) : [table](https://www.lua.org/pil/2.5.html)
 
 Concatenates two tables. The first table is modified.
