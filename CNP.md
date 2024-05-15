@@ -1,3 +1,5 @@
+# CNP (Copper Network Protocol)
+
 The outermost packet is always a CNP packet, it looks like this:
 
 ```
