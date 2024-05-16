@@ -122,3 +122,9 @@ Sets a custom handler for [CryptoNet Message Events](https://github.com/Racooder
 ##### setRestApi(`requestMethod`: [CttpRequestMethod](https://github.com/Racooder/copper-os/wiki/cNet#CttpRequestMethod), `path`: [string](https://www.lua.org/pil/2.4.html), `handler`: [function](https://www.lua.org/pil/2.6.html))
 
 Sets a handler for a [CTTP Request](https://github.com/Racooder/copper-os/wiki/CTTP#Requests)
+
+##### register(`serverId`: [string](https://www.lua.org/pil/2.4.html), `username`: [string](https://www.lua.org/pil/2.4.html), `password`: [string](https://www.lua.org/pil/2.4.html), `timeout`: [number](https://www.lua.org/pil/2.3.html), `modemSide`: [ModemSide](https://github.com/Racooder/copper-os/wiki/cNet#ModemSide)) : [integer](https://www.lua.org/pil/2.3.html)
+
+##### login(`connection`: [CtcpConnection](https://github.com/Racooder/copper-os/wiki/cNet#CtcpConnection)|[table](https://www.lua.org/pil/2.5.html), `username`: [string](https://www.lua.org/pil/2.4.html), `password`: [string](https://www.lua.org/pil/2.4.html))
+
+##### logout(`connection`: [CtcpConnection](https://github.com/Racooder/copper-os/wiki/cNet#CtcpConnection))
